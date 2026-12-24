@@ -39,9 +39,9 @@
 
 | N° | Ligne | Problème trouvé | Ma correction | Trouvé grâce à… (validateur / test) |
 |---|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
+| 1 | ligne 1|Absence de <!DOCTYPE html>|<!DOCTYPE html>| Validateur |
+| 2 | ligne 6|absence de title|<title>debocage<title>|validateur|
+| 3 |ligne 10 |<h1> fermé par un h2|<h1></h1>|Validateur|
 | 4 | | | | |
 | 5 | | | | |
 | 6 | | | | |
