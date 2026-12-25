@@ -119,13 +119,18 @@ Comparez lettre par lettre :
 
 - Trouvez une vraie photo libre de droits (sur [Wikimedia Commons](https://commons.wikimedia.org), [Unsplash](https://unsplash.com/fr) ou [Pixabay](https://pixabay.com/fr/)), téléchargez-la dans le dossier `images` et affichez-la. Indiquez le nom de l'auteur et la source dans une `<figcaption>`.
 - Il est aussi possible d'afficher une image directement depuis Internet avec une URL absolue (`src="https://…"`). Pourquoi est-ce préférable de télécharger l'image dans votre projet ? (Pensez à ce qui se passe si le site d'origine supprime l'image.)
+Pour eviter de donner accès à notre projet depuis une source extérieure.
 
 ## Questions de compréhension
 
 1. À quoi sert l'attribut `alt` ? Citez deux situations où il est utilisé.
+L'attribut alt permet de décrire une image pour un non voyant ou lorsqu'elle n'affiche pas sur le navigateur. 
+Il peut être utilisé lorsque l'image apporte une information ou est un lien.
 2. Pourquoi indiquer `width` et `height` alors que l'image s'affiche très bien sans ?
-3. Quand doit-on écrire `alt=""` (vide) ?
-4. Quelle est la différence entre `<figcaption>` et `alt` ?
+il faut indiquer width et height pour donner des dimensions à l'image.
+3. Quand doit-on écrire `alt=""` (vide) ? lorsque l'image est décorative.
+4. Quelle est la différence entre `<figcaption>` et `alt` ? 
+Figcaption permet d'écrire la légende d'une image et alt décrit l'image.
 
 ## Lien avec le brief PlantEvo
 
