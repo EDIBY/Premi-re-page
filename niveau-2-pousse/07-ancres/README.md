@@ -87,14 +87,20 @@ On écrit d'abord le chemin du fichier, puis `#` et l'identifiant, **sans espace
 
 - Dans la recette de la salade de fruits, transformez le nom de chaque fruit en lien vers sa section dans le guide.
 - Ajoutez une sixième section (le fruit tropical de votre choix), puis mettez à jour le sommaire. Vérifiez vos informations dans une source fiable !
-- Testez `<a href="#">` : où vous emmène ce lien ? Pourquoi est-il préférable de viser un `id` précis ?
+- Testez `<a href="#">` : où vous emmène ce lien ? il emmène au haut de page.
+Pourquoi est-il préférable de viser un `id` précis ? pour être sur cette partie précise.
 
 ## Questions de compréhension
 
-1. Qu'est-ce qui s'ajoute dans la barre d'adresse quand on clique sur un lien interne ? À quoi cela peut-il servir (pensez au partage d'un lien avec un ami) ?
+1. Qu'est-ce qui s'ajoute dans la barre d'adresse quand on clique sur un lien interne ?
+L'idée de la section.
+ À quoi cela peut-il servir (pensez au partage d'un lien avec un ami) ?
+ A diriger quelqu'un vers la partie de ma page qui porte cet id.
 2. Pourquoi un `id` doit-il être **unique** dans une page ?
+Il identifie une partie précise de la page.
 3. Depuis `recettes.html`, quelle est la différence entre `href="#mangue"` et `href="index.html#mangue"` ?
-4. Que fait le bouton « Précédent » après un clic sur un lien interne ?
+href="#mangue" t'envoie sur la partie de la page recettes.html qui à l'id="mangue et href="index.html#mangue" t'envoie sur la partie de la page index.html qui à l'id="mangue.
+4. Que fait le bouton « Précédent » après un clic sur un lien interne ? Il renvoie au lien sur lequel vous avez clicquez avant.
 
 ## Lien avec le brief PlantEvo
 
