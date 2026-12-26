@@ -52,13 +52,13 @@ Ensuite, modifiez `index.html` (les numéros correspondent aux commentaires `TOD
 
 ## Critères de réussite
 
-- [ ] Ma maquette papier est faite et chaque rectangle correspond à une balise de mon code.
-- [ ] Il ne reste aucun `<div>` ni `<span>` (ou je sais justifier chacun d'eux).
-- [ ] La page contient exactement **un** `<h1>`, **un** `<main>` et **un** `<nav>`.
-- [ ] Les liens du menu sont dans une liste `<ul>` et fonctionnent toujours.
-- [ ] Chaque `<article>` et l'`<aside>` commencent par un titre `<h2>`.
-- [ ] Les deux dates sont dans des `<time datetime="…">` au bon format.
-- [ ] Les fausses listes sont devenues de vraies listes.
+- [x] Ma maquette papier est faite et chaque rectangle correspond à une balise de mon code.
+- [x] Il ne reste aucun `<div>` ni `<span>` (ou je sais justifier chacun d'eux).
+- [x] La page contient exactement **un** `<h1>`, **un** `<main>` et **un** `<nav>`.
+- [x] Les liens du menu sont dans une liste `<ul>` et fonctionnent toujours.
+- [x] Chaque `<article>` et l'`<aside>` commencent par un titre `<h2>`.
+- [x] Les deux dates sont dans des `<time datetime="…">` au bon format.
+- [x] Les fausses listes sont devenues de vraies listes.
 - [ ] Le validateur W3C n'affiche aucune erreur.
 
 ## Indices
@@ -109,9 +109,17 @@ Dans le validateur W3C, cliquez sur **More options**, cochez **outline**, puis l
 ## Questions de compréhension
 
 1. Avant et après votre travail, la page s'affiche presque pareil. Alors, à quoi sert la sémantique ? (Pensez à trois « lecteurs » : un lecteur d'écran, un moteur de recherche, un autre développeur.)
+La sémantique facilite la navagation d'un lecteur d'écran, aide les moteurs de recherche à comprendre le contenu de notre page et facilite la comprehension du code.
+
 2. Quelle est la différence entre `<article>` et `<section>` ?
+L'article a un contenu qui est indépendant des autres contenu de la page, la section permet quand à elle regroupe les elements d'une thematqiue, ou d'une partie de la page, subdivisé en chapitre, sous-thème ou meme en plusieurs articles portant sur le meme theme.
+
 3. Peut-on avoir plusieurs `<header>` dans une page ? Et plusieurs `<main>` ?
+Plusieurs header oui mais pas plusieurs main.
+
 4. Pourquoi utiliser `<strong>` plutôt que `<b>` pour un passage important ?
+<Strong> met le text en gras.
+<b> est utilisé pour attirer l'attention des lecteurs sur son contenu.
 
 ## Lien avec le brief PlantEvo
 
